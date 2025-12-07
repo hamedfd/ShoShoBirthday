@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عيد ميلاد سعيد شوشتييي ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Tajawal', sans-serif;
+    background:linear-gradient(140deg,#ffe2ec,#ffd7e5,#ffeaf3);
+    background-size:300% 300%;
+    animation:bg 12s ease infinite;
+    color:#462233;
+    overflow-x:hidden;
+}
+@keyframes bg{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+.container{
+    text-align:center;
+    padding: 20px 15px;
+    max-width:800px;
+    margin:auto;
+}
+
+h1{
+    font-size:32px;
+    color:#c93170;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    font-size:17px;
+    color:#6d3655;
+    margin-bottom:22px;
+}
+
+.card{
+    background:rgba(255,255,255,0.6);
+    padding:18px;
+    border-radius:18px;
+    margin:18px auto;
+    box-shadow:0 8px 25px rgba(0,0,0,0.15);
+    backdrop-filter: blur(6px);
+}
+
+img.mainImg{
+    width:100%;
+    border-radius:18px;
+    max-height:420px;
+    object-fit:contain;
+    background:white;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+    margin-top:18px;
+}
+.gallery img{
+    width:100%;
+    height:150px;
+    object-fit:contain;
+    border-radius:14px;
+    background:white;
+}
+
+button{
+    margin-top:15px;
+    padding:12px 20px;
+    background:#c93170;
+    border:none;
+    border-radius:12px;
+    color:white;
+    font-weight:700;
+    cursor:pointer;
+    font-size:17px;
+}
+
+button:hover{
+    background:#e9498b;
+}
+
+#music{
+    display:none;
+}
+
+.heartFly{
+    position:fixed;
+    bottom:-10px;
+    left:50%;
+    font-size:22px;
+    animation:fly 5s linear infinite;
+    opacity:0.85;
+    z-index:10;
+}
+@keyframes fly{
+    0%{transform:translateX(0) translateY(0) rotate(0);}
+    50%{transform:translateX(-40px) translateY(-220px) rotate(15deg);}
+    100%{transform:translateX(40px) translateY(-480px) rotate(-15deg); opacity:0;}
+}
+
+/* نص بحبك شوشو */
+.loveText{
+    position:fixed;
+    bottom:40%;
+    left:50%;
+    transform:translateX(-50%);
+    font-size:30px;
+    color:#c93170;
+    font-weight:700;
+    opacity:0;
+    animation:showLove 2.3s ease forwards;
+    z-index:20;
+}
+
+@keyframes showLove{
+    0%{opacity:0; transform:translate(-50%, 20px);}
+    30%{opacity:1; transform:translate(-50%, 0);}
+    80%{opacity:1;}
+    100%{opacity:0; transform:translate(-50%, -20px);}
+}
+</style>
+
+</head>
+<body>
+<!-- صفحة البداية -->
+<div id="startScreen" style="
+    position:fixed;
+    top:0; left:0;
+    width:100%; height:100%;
+    background:rgba(255, 225, 240, 0.95);
+    backdrop-filter:blur(5px);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    z-index:9999;
+">
+    <h2 style="font-size:28px; color:#c93170; margin-bottom:20px;">
+        جاهزة يا روحي ❤️؟
+    </h2>
+
+    <button id="startBtn" style="
+        padding:14px 28px;
+        background:#c93170;
+        border:none;
+        color:white;
+        font-size:20px;
+        border-radius:14px;
+        cursor:pointer;
+        font-weight:700;
+    ">
+        يلا بينا 
+    </button>
+</div>
+
+<div class="container">
+    <h1>كل سنه وانتي بالف خير حبي ❤️</h1>
+    <audio id="firstAudio" src="s.mp3" preload="auto" playsinline></audio>
+<audio id="secondAudio" src="t.mp3" preload="auto" playsinline></audio>
+
+
+    <img src="main.png" class="mainImg">
+
+    <div class="subtitle">
+        اليوم مو يوم عادي… اليوم يومك، يوم ابتسامتك، يوم حضورك اللي يغيّر كل شيء حوله.
+    </div>
+
+    <div class="card">
+        <h2 class="heart">💗</h2>
+        <p style="font-size:17px; line-height:1.9;">
+            شيخة…  
+            في هاليوم الجميل، أحب أقول لك إنك مو بس بسنة جديدة من عمرك،  
+            أنتِ فرحة جديدة في حياتي أنا، نعمة، ولحظة حلوة تتكرر كل ما شفتك.  
+            أتمنى لك سنة مليانة راحة، ضحك، حب، وتحقيق أحلامك وحدة وحدة.  
+            وكل عام وإنتِ الشخص الأقرب لروحي.  
+            وربي يجعلك من نصيبي وتكوني زوجتي عاجلا ليس اجلا باذنه تعالى.
+            <br><br>
+            بحبكككككك ❤️
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>ذكرياتنا الجميلة 💞</h3>
+        <div class="gallery">
+            <img src="im1.jpg">
+            <img src="im2.jpg">
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>هدية بسيطة 🎁</h3>
+        <p>كل ما تبين تشوفين كلمات حلوة مني</p>
+        <button onclick="activateLove()">اضغطي هنا...وابتسمي ✨</button>
+    </div>
+</div>
+
+<script>
+// قائمة الكلمات الجميلة اللي راح تظهر عشوائياً
+const loveWords = [
+    "بحبك شوشو ❤️",
+    "يا عسليييي 🥺❤️",
+    "يا روحي ❤️",
+    "يا حياتي ❤️",
+    "بعشقك ❤️🔥",
+    "بتنفسك ❤️",
+    "بهواك ❤️",
+    "بموت فيك 😭❤️",
+    "سكرتييي ❤️",
+    "عمري ❤️",
+    "البييي ❤️",
+    "أحبش ❤️",
+    "يا عيوني 👀❤️",
+    "يا نور عيوني ✨❤️",
+    "يا نبضات قلبي ❤️💓",
+    "فداك كلييي❤️",
+    "احبك ولككك❤️",
+    "احححححح بس قديشك عسل وتنوكلي❤️",
+    "يا حبييي ❤️"
+];
+
+function flyHearts(){
+    for(let i=0;i<15;i++){
+        let h=document.createElement("div");
+        h.className="heartFly";
+        h.style.left=(Math.random()*100)+"vw";
+        h.style.animationDuration=(3+Math.random()*3)+"s";
+        h.innerHTML="💗";
+        document.body.appendChild(h);
+        setTimeout(()=>h.remove(),5000);
+    }
+}
+
+// 🔥 تغيير النص بشكل عشوائي
+function showLoveText(){
+    let text=document.createElement("div");
+    text.className="loveText";
+
+    // اختيار كلمة عشوائية
+    const randomWord = loveWords[Math.floor(Math.random() * loveWords.length)];
+
+    text.innerHTML = randomWord;
+
+    document.body.appendChild(text);
+    setTimeout(()=>text.remove(),2500);
+}
+
+function playMusic(){
+    const m = document.getElementById("music");
+    m.play().catch(()=>{});
+}
+
+function activateLove(){
+    flyHearts();
+    showLoveText(); // ← الآن تظهر كلمة جديدة كل مرة
+    playMusic();
+}
+
+</script>
+<script>
+document.getElementById("startBtn").addEventListener("click", () => {
+
+    // إخفاء شاشة البداية
+    document.getElementById("startScreen").style.display = "none";
+
+    // تشغيل الصوتين بالتسلسل
+    const s = document.getElementById("firstAudio");
+    const t = document.getElementById("secondAudio");
+
+    s.play().then(() => {
+        s.onended = () => t.play();
+    }).catch(()=>{});
+});
+</script>
+
+</body>
+</html>
